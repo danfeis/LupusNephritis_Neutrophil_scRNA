@@ -1,0 +1,160 @@
+GWASID	Stage	Beta	SE	Pval	Metabolites
+GCST90451702	mild	0.047351	0.13061	0.71727	Urinary acetate to urinary creatinine ratio
+GCST90451702	moderate	-0.14181	0.10473	0.1771	Urinary acetate to urinary creatinine ratio
+GCST90451702	severe	-0.23706	0.14341	0.099611	Urinary acetate to urinary creatinine ratio
+GCST90451703	mild	-0.14704	0.13297	0.2699	Urinary alanine to urinary creatinine ratio
+GCST90451703	moderate	-0.0064044	0.10209	0.95004	Urinary alanine to urinary creatinine ratio
+GCST90451703	severe	-0.10154	0.14215	0.47572	Urinary alanine to urinary creatinine ratio
+GCST90451704	mild	0.016234	0.13925	0.90729	Urinary allantoin to urinary creatinine ratio
+GCST90451704	moderate	-0.0051363	0.10336	0.96041	Urinary allantoin to urinary creatinine ratio
+GCST90451704	severe	-0.045155	0.14344	0.75318	Urinary allantoin to urinary creatinine ratio
+GCST90451705	mild	0.14479	0.13005	0.26668	Urinary 2-hydroxyisobutyrate to urinary creatinine ratio
+GCST90451705	moderate	0.096682	0.10896	0.37585	Urinary 2-hydroxyisobutyrate to urinary creatinine ratio
+GCST90451705	severe	0.020381	0.15182	0.89332	Urinary 2-hydroxyisobutyrate to urinary creatinine ratio
+GCST90451706	mild	-0.11879	0.14151	0.40202	Urinary arabinose to urinary creatinine ratio
+GCST90451706	moderate	0.08425	0.11074	0.4476	Urinary arabinose to urinary creatinine ratio
+GCST90451706	severe	-0.098827	0.15348	0.52025	Urinary arabinose to urinary creatinine ratio
+GCST90451707	mild	-0.091039	0.15092	0.54693	Urinary 3-aminoisobutyrate to urinary creatinine ratio
+GCST90451707	moderate	-0.074414	0.11161	0.50562	Urinary 3-aminoisobutyrate to urinary creatinine ratio
+GCST90451707	severe	-0.0080855	0.16732	0.9615	Urinary 3-aminoisobutyrate to urinary creatinine ratio
+GCST90451708	mild	0.37745	0.13969	0.0073847	Urinary 3-hydroxyisobutyrate to urinary creatinine ratio
+GCST90451708	moderate	0.33721	0.11158	0.0028059	Urinary 3-hydroxyisobutyrate to urinary creatinine ratio
+GCST90451708	severe	0.24126	0.14852	0.10559	Urinary 3-hydroxyisobutyrate to urinary creatinine ratio
+GCST90451709	mild	0.13867	0.13364	0.30048	Urinary 3-hydroxyisovalerate to urinary creatinine ratio
+GCST90451709	moderate	0.19827	0.10376	0.057296	Urinary 3-hydroxyisovalerate to urinary creatinine ratio
+GCST90451709	severe	0.18933	0.14585	0.19547	Urinary 3-hydroxyisovalerate to urinary creatinine ratio
+GCST90451710	mild	-0.29444	0.13398	0.028933	Urinary cis-aconitate to urinary creatinine ratio
+GCST90451710	moderate	-0.22576	0.10003	0.024984	Urinary cis-aconitate to urinary creatinine ratio
+GCST90451710	severe	-0.23263	0.13889	0.095228	Urinary cis-aconitate to urinary creatinine ratio
+GCST90451711	mild	-0.10127	0.13097	0.44013	Urinary citrate to urinary creatinine ratio
+GCST90451711	moderate	-0.048106	0.10001	0.63099	Urinary citrate to urinary creatinine ratio
+GCST90451711	severe	-0.16203	0.13766	0.24035	Urinary citrate to urinary creatinine ratio
+GCST90451712	mild	0.11442	0.12858	0.37442	Urinary creatine to urinary creatinine ratio
+GCST90451712	moderate	0.031476	0.1005	0.75442	Urinary creatine to urinary creatinine ratio
+GCST90451712	severe	0.1131	0.145	0.43612	Urinary creatine to urinary creatinine ratio
+GCST90451713	mild	-0.13359	0.14267	0.35002	Urinary creatinine
+GCST90451713	moderate	0.061933	0.11277	0.58343	Urinary creatinine
+GCST90451713	severe	-0.029552	0.15356	0.84755	Urinary creatinine
+GCST90451714	mild	-0.017497	0.12826	0.8916	Urinary dimethylamine to urinary creatinine ratio
+GCST90451714	moderate	-7.5937e-05	0.096868	0.99938	Urinary dimethylamine to urinary creatinine ratio
+GCST90451714	severe	0.0046488	0.14063	0.97366	Urinary dimethylamine to urinary creatinine ratio
+GCST90451715	mild	0.13712	0.13299	0.30355	Urinary 4-deoxyerythronic acid to urinary creatinine ratio
+GCST90451715	moderate	-0.038389	0.10481	0.71451	Urinary 4-deoxyerythronic acid to urinary creatinine ratio
+GCST90451715	severe	0.10551	0.13476	0.43442	Urinary 4-deoxyerythronic acid to urinary creatinine ratio
+GCST90451716	mild	0.29011	0.14272	0.043187	Urinary 4-deoxythreonate to urinary creatinine ratio
+GCST90451716	moderate	0.16028	0.10528	0.12933	Urinary 4-deoxythreonate to urinary creatinine ratio
+GCST90451716	severe	0.041651	0.14817	0.77887	Urinary 4-deoxythreonate to urinary creatinine ratio
+GCST90451717	mild	0.043117	0.14275	0.76288	Urinary ethanolamine to urinary creatinine ratio
+GCST90451717	moderate	0.10038	0.10464	0.33845	Urinary ethanolamine to urinary creatinine ratio
+GCST90451717	severe	0.1573	0.15132	0.29959	Urinary ethanolamine to urinary creatinine ratio
+GCST90451718	mild	0.034508	0.14258	0.80897	Urinary ethanol to urinary creatinine ratio
+GCST90451718	moderate	0.1713	0.11113	0.12464	Urinary ethanol to urinary creatinine ratio
+GCST90451718	severe	0.051763	0.15325	0.73582	Urinary ethanol to urinary creatinine ratio
+GCST90451719	mild	0.077766	0.13801	0.57362	Urinary formate to urinary creatinine ratio
+GCST90451719	moderate	-0.045849	0.10547	0.6642	Urinary formate to urinary creatinine ratio
+GCST90451719	severe	-0.039571	0.13962	0.7771	Urinary formate to urinary creatinine ratio
+GCST90451720	mild	-0.12576	0.13823	0.36384	Urinary 2-furoylglycine to urinary creatinine ratio
+GCST90451720	moderate	-0.089383	0.096567	0.35565	Urinary 2-furoylglycine to urinary creatinine ratio
+GCST90451720	severe	0.037612	0.1425	0.79204	Urinary 2-furoylglycine to urinary creatinine ratio
+GCST90451721	mild	-0.11145	0.13164	0.39804	Urinary glutamine to urinary creatinine ratio
+GCST90451721	moderate	-0.053427	0.10776	0.62052	Urinary glutamine to urinary creatinine ratio
+GCST90451721	severe	0.14571	0.14506	0.31615	Urinary glutamine to urinary creatinine ratio
+GCST90451722	mild	-0.078147	0.13041	0.54959	Urinary glycine to urinary creatinine ratio
+GCST90451722	moderate	0.12738	0.10174	0.21186	Urinary glycine to urinary creatinine ratio
+GCST90451722	severe	-0.15513	0.14137	0.27355	Urinary glycine to urinary creatinine ratio
+GCST90451723	mild	0.1751	0.14474	0.22756	Urinary glycolic acid to urinary creatinine ratio
+GCST90451723	moderate	-0.11772	0.11105	0.29025	Urinary glycolic acid to urinary creatinine ratio
+GCST90451723	severe	0.062694	0.15515	0.68651	Urinary glycolic acid to urinary creatinine ratio
+GCST90451724	mild	-0.0077688	0.14154	0.95627	Urinary hippurate to urinary creatinine ratio
+GCST90451724	moderate	0.020172	0.10681	0.85037	Urinary hippurate to urinary creatinine ratio
+GCST90451724	severe	-0.2248	0.14626	0.12558	Urinary hippurate to urinary creatinine ratio
+GCST90451725	mild	0.0068308	0.14103	0.96141	Urinary histidine to urinary creatinine ratio
+GCST90451725	moderate	0.11206	0.10469	0.28558	Urinary histidine to urinary creatinine ratio
+GCST90451725	severe	-0.12481	0.14783	0.39934	Urinary histidine to urinary creatinine ratio
+GCST90451726	mild	0.15401	0.13985	0.2719	Urinary 3-(3-hydroxyphenyl)-3-hydroxypropionic acid to urinary creatinine ratio
+GCST90451726	moderate	0.19699	0.10723	0.067528	Urinary 3-(3-hydroxyphenyl)-3-hydroxypropionic acid to urinary creatinine ratio
+GCST90451726	severe	-0.055391	0.14083	0.69442	Urinary 3-(3-hydroxyphenyl)-3-hydroxypropionic acid to urinary creatinine ratio
+GCST90451727	mild	-0.0090258	0.13902	0.94829	Urinary hypoxanthine to urinary creatinine ratio
+GCST90451727	moderate	-0.036166	0.10347	0.72702	Urinary hypoxanthine to urinary creatinine ratio
+GCST90451727	severe	0.19117	0.13868	0.1693	Urinary hypoxanthine to urinary creatinine ratio
+GCST90451728	mild	-0.16519	0.13964	0.23798	Urinary isoleucine to urinary creatinine ratio
+GCST90451728	moderate	0.27639	0.10369	0.0082506	Urinary isoleucine to urinary creatinine ratio
+GCST90451728	severe	0.020987	0.14089	0.88171	Urinary isoleucine to urinary creatinine ratio
+GCST90451729	mild	0.073756	0.14449	0.61019	Urinary indoxyl sulfate to urinary creatinine ratio
+GCST90451729	moderate	-0.107	0.1034	0.30191	Urinary indoxyl sulfate to urinary creatinine ratio
+GCST90451729	severe	-0.03078	0.1435	0.83034	Urinary indoxyl sulfate to urinary creatinine ratio
+GCST90451730	mild	-0.13061	0.12506	0.29736	Urinary lactate to urinary creatinine ratio
+GCST90451730	moderate	0.097525	0.10448	0.3516	Urinary lactate to urinary creatinine ratio
+GCST90451730	severe	-0.0048398	0.13999	0.97245	Urinary lactate to urinary creatinine ratio
+GCST90451731	mild	-0.35019	0.14477	0.016306	Urinary leucine to urinary creatinine ratio
+GCST90451731	moderate	-0.0095656	0.10913	0.93023	Urinary leucine to urinary creatinine ratio
+GCST90451731	severe	0.013007	0.16013	0.93533	Urinary leucine to urinary creatinine ratio
+GCST90451732	mild	0.052816	0.14564	0.71719	Urinary mannitol to urinary creatinine ratio
+GCST90451732	moderate	-0.059185	0.10577	0.57633	Urinary mannitol to urinary creatinine ratio
+GCST90451732	severe	0.15204	0.15296	0.32119	Urinary mannitol to urinary creatinine ratio
+GCST90451733	mild	-0.002178	0.13453	0.9871	Urinary 3-hydroxyhippurate to urinary creatinine ratio
+GCST90451733	moderate	0.11473	0.098317	0.24449	Urinary 3-hydroxyhippurate to urinary creatinine ratio
+GCST90451733	severe	0.079492	0.14071	0.57264	Urinary 3-hydroxyhippurate to urinary creatinine ratio
+GCST90451734	mild	-0.15758	0.14008	0.26174	Urinary 1-methylnicotinamide to urinary creatinine ratio
+GCST90451734	moderate	0.0033771	0.10728	0.97492	Urinary 1-methylnicotinamide to urinary creatinine ratio
+GCST90451734	severe	0.15761	0.15283	0.30344	Urinary 1-methylnicotinamide to urinary creatinine ratio
+GCST90451735	mild	-0.19052	0.14447	0.1885	Urinary pyroglutamate to urinary creatinine ratio
+GCST90451735	moderate	-0.052157	0.11051	0.6374	Urinary pyroglutamate to urinary creatinine ratio
+GCST90451735	severe	-0.12681	0.15219	0.40552	Urinary pyroglutamate to urinary creatinine ratio
+GCST90451736	mild	-0.19802	0.12667	0.11931	Urinary 4-hydroxyhippurate to urinary creatinine ratio
+GCST90451736	moderate	0.013598	0.091616	0.88215	Urinary 4-hydroxyhippurate to urinary creatinine ratio
+GCST90451736	severe	0.13063	0.13979	0.351	Urinary 4-hydroxyhippurate to urinary creatinine ratio
+GCST90451737	mild	-0.34608	0.13512	0.011039	Urinary propylene glycol to urinary creatinine ratio
+GCST90451737	moderate	-0.074807	0.1111	0.50143	Urinary propylene glycol to urinary creatinine ratio
+GCST90451737	severe	0.051086	0.15325	0.73916	Urinary propylene glycol to urinary creatinine ratio
+GCST90451738	mild	-0.14027	0.14551	0.33602	Urinary proline betaine to urinary creatinine ratio
+GCST90451738	moderate	0.0024282	0.1038	0.98136	Urinary proline betaine to urinary creatinine ratio
+GCST90451738	severe	0.07024	0.15497	0.65077	Urinary proline betaine to urinary creatinine ratio
+GCST90451739	mild	0.013581	0.12955	0.9166	Urinary pseudouridine to urinary creatinine ratio
+GCST90451739	moderate	0.039986	0.095181	0.67482	Urinary pseudouridine to urinary creatinine ratio
+GCST90451739	severe	-0.027915	0.13486	0.83619	Urinary pseudouridine to urinary creatinine ratio
+GCST90451740	mild	-0.053428	0.14551	0.71381	Urinary quinic acid to urinary creatinine ratio
+GCST90451740	moderate	-0.074376	0.10062	0.4606	Urinary quinic acid to urinary creatinine ratio
+GCST90451740	severe	-0.25367	0.14918	0.09034	Urinary quinic acid to urinary creatinine ratio
+GCST90451741	mild	0.17771	0.13271	0.18181	Urinary sucrose to urinary creatinine ratio
+GCST90451741	moderate	-0.13718	0.10419	0.18932	Urinary sucrose to urinary creatinine ratio
+GCST90451741	severe	-0.13092	0.14302	0.3609	Urinary sucrose to urinary creatinine ratio
+GCST90451742	mild	-0.17451	0.13766	0.20612	Urinary trans-aconitate to urinary creatinine ratio
+GCST90451742	moderate	0.062588	0.098299	0.52497	Urinary trans-aconitate to urinary creatinine ratio
+GCST90451742	severe	0.042911	0.13267	0.74665	Urinary trans-aconitate to urinary creatinine ratio
+GCST90451743	mild	-0.0054933	0.1322	0.96689	Urinary taurine to urinary creatinine ratio
+GCST90451743	moderate	0.0090716	0.098453	0.92667	Urinary taurine to urinary creatinine ratio
+GCST90451743	severe	0.0018539	0.13639	0.98917	Urinary taurine to urinary creatinine ratio
+GCST90451744	mild	-0.29908	0.14354	0.038258	Urinary threonine to urinary creatinine ratio
+GCST90451744	moderate	-0.042079	0.10575	0.69108	Urinary threonine to urinary creatinine ratio
+GCST90451744	severe	-0.30217	0.14474	0.037865	Urinary threonine to urinary creatinine ratio
+GCST90451745	mild	-0.011026	0.13145	0.93323	Urinary trimethylamine-n-oxide to urinary creatinine ratio
+GCST90451745	moderate	-0.03453	0.094613	0.71549	Urinary trimethylamine-n-oxide to urinary creatinine ratio
+GCST90451745	severe	0.16153	0.14008	0.24999	Urinary trimethylamine-n-oxide to urinary creatinine ratio
+GCST90451746	mild	0.019173	0.13412	0.88645	Urinary 3-methylhistidine to urinary creatinine ratio
+GCST90451746	moderate	0.05215	0.10082	0.60549	Urinary 3-methylhistidine to urinary creatinine ratio
+GCST90451746	severe	0.037042	0.15194	0.8076	Urinary 3-methylhistidine to urinary creatinine ratio
+GCST90451747	mild	-0.070196	0.12561	0.57678	Urinary trigonelline to urinary creatinine ratio
+GCST90451747	moderate	0.049017	0.097538	0.61578	Urinary trigonelline to urinary creatinine ratio
+GCST90451747	severe	-0.060337	0.13629	0.65837	Urinary trigonelline to urinary creatinine ratio
+GCST90451748	mild	-0.18494	0.14701	0.20959	Urinary tryptophan to urinary creatinine ratio
+GCST90451748	moderate	0.058234	0.10685	0.58628	Urinary tryptophan to urinary creatinine ratio
+GCST90451748	severe	0.054403	0.15175	0.72027	Urinary tryptophan to urinary creatinine ratio
+GCST90451749	mild	-0.14047	0.13006	0.28122	Urinary tyrosine to urinary creatinine ratio
+GCST90451749	moderate	0.050833	0.10011	0.61213	Urinary tyrosine to urinary creatinine ratio
+GCST90451749	severe	-0.0067177	0.13966	0.96167	Urinary tyrosine to urinary creatinine ratio
+GCST90451750	mild	0.18377	0.13566	0.17679	Urinary uracil to urinary creatinine ratio
+GCST90451750	moderate	0.15814	0.11214	0.15987	Urinary uracil to urinary creatinine ratio
+GCST90451750	severe	0.16022	0.1554	0.30356	Urinary uracil to urinary creatinine ratio
+GCST90451751	mild	-0.20002	0.14198	0.16021	Urinary urea to urinary creatinine ratio
+GCST90451751	moderate	-0.21715	0.10864	0.046851	Urinary urea to urinary creatinine ratio
+GCST90451751	severe	-0.098115	0.15049	0.51503	Urinary urea to urinary creatinine ratio
+GCST90451752	mild	0.063715	0.1295	0.62318	Urinary valine to urinary creatinine ratio
+GCST90451752	moderate	-0.12426	0.098828	0.20995	Urinary valine to urinary creatinine ratio
+GCST90451752	severe	0.0035498	0.14166	0.98003	Urinary valine to urinary creatinine ratio
+GCST90451753	mild	-0.18669	0.14124	0.18751	Urinary xanthosine to urinary creatinine ratio
+GCST90451753	moderate	0.082372	0.10855	0.44874	Urinary xanthosine to urinary creatinine ratio
+GCST90451753	severe	0.03724	0.15286	0.80772	Urinary xanthosine to urinary creatinine ratio
+GCST90451754	mild	0.17891	0.15244	0.24169	Urinary xylose to urinary creatinine ratio
+GCST90451754	moderate	0.090569	0.11784	0.44296	Urinary xylose to urinary creatinine ratio
+GCST90451754	severe	0.14759	0.15975	0.35645	Urinary xylose to urinary creatinine ratio

@@ -1,0 +1,70 @@
+# ==============================================================================
+# Bioinformatics / scRNA-seq Project .gitignore
+# ==============================================================================
+
+# Raw & processed large bioinformatics data
+FASTQ/
+CellRanger/
+DownloadData/
+RData/
+/LINCS/
+/MAGMA/
+SCENIC_CellType/Result/
+SCENIC_CellType/*.feather
+SCENIC_CellType/*.tbl
+*.RData
+*.rda
+*.rds
+*.RDS
+*.loom
+*.h5
+*.h5ad
+*.gctx
+*.feather
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.tar
+*.tar.gz
+*.zip
+
+# Generated figures & plots (keep scripts, ignore heavy outputs)
+Figures/
+SupplementaryFigure/
+SupplementaryTable/
+Images/
+Rplots.pdf
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.svg
+
+# HPC / Scheduler logs & core dumps
+*.e
+*.o
+*.log
+core.*
+nohup.out
+
+# R / RStudio / Python temporary files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
+test
+test.*
+Book*.xlsx
+AGENTS.md

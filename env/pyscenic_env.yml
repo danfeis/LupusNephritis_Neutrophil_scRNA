@@ -1,0 +1,12 @@
+name: pyscenic_ln_neutrophil
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - loompy
+  - pyscenic
+  - velocyto.py
