@@ -31,7 +31,7 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
 │   ├── genelists/                           # Curated immune, maturation, granule, cytokine & ISG gene sets
 │   ├── kegg_metabolism/                     # KEGG human metabolic pathway table (KEGG_hsa_metabolism2.tsv)
 │   ├── lincs/                               # LINCS L1000 download notes & FDA Drugs@FDA snapshot (Products.txt)
-│   ├── magma/                               # MAGMA blood & urine metabolite association results (Fig 6B-6C)
+│   ├── magma/                               # MAGMA blood & urine metabolite results (Fig 6B-6C) & GWAS links
 │   └── pyscenic/                            # Processed TF-target regulon tables (.tsv.gz) & mm10 cisTarget URLs
 └── scripts/
     ├── 01_wholeblood_processing/            # Whole-blood SoupX, DoubletFinder, integration, QC/PCA & scDEGs
@@ -101,7 +101,7 @@ Large raw and intermediate files (FASTQ, CellRanger outputs, `.RData`, `.loom`, 
 - **Reference genome**: 10x Genomics `refdata-gex-mm10-2020-A`.
 - **pySCENIC mm10 cisTarget databases**: See `resources/pyscenic/README.md` for verified download URLs and SHA-256 checksums.
 - **LINCS L1000 & FDA Drugs@FDA**: See `resources/lincs/README.md` for GEO `pert_info` download instructions (`GSE92742`, `GSE70138`) and the included `Products.txt` snapshot (2025-03-25).
-- **Companion datasets**: Mouse kidney scRNA-seq (`Kidney_Combined.RData`); MAGMA summary statistics (`resources/magma/`); SLE bulk DEGs & CUT&Tag consensus peaks (provided in Manuscript Supplementary Tables).
+- **Companion datasets**: Mouse kidney scRNA-seq (`Kidney_Combined.RData`); MAGMA summary statistics & blood/urine metabolite GWAS Catalog links (`resources/magma/README.md`: `GCST90301941`-`GCST90302173` and `GCST90451702`-`GCST90451754`); SLE bulk DEGs & CUT&Tag consensus peaks (provided in Manuscript Supplementary Tables).
 
 ### Resource-to-Script Path Mapping
 
