@@ -25,8 +25,12 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
 ├── config/
 │   └── paths.R                              # Path configuration template
 ├── env/
-│   ├── R_packages.R                         # R / Bioconductor / GitHub package dependencies
-│   └── pyscenic_env.yml                     # Python / pySCENIC / velocyto Conda environment
+│   ├── Seurat.yml                           # Primary Seurat v4 scRNA-seq & figure environment (R 4.3.3)
+│   ├── r-velo.yml                           # RNA velocity (velocyto.py / velocyto.R) environment
+│   ├── monocle3.yml                         # Monocle3 trajectory validation environment (R 4.4.3)
+│   ├── SCENIC.yml                           # pySCENIC regulon inference environment (Python 3.9.13)
+│   ├── cellchat.yml                         # Exported R 4.2.2 cellchat environment (CellChat 1.6.1 in Seurat.yml)
+│   └── LINCS.yml                            # LINCS L1000 GSEA & FDA drug repurposing environment (R 4.1.3)
 ├── resources/
 │   ├── genelists/                           # Curated immune, maturation, granule, cytokine & ISG gene sets
 │   ├── kegg_metabolism/                     # KEGG human metabolic pathway table (KEGG_hsa_metabolism2.tsv)
@@ -82,12 +86,24 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
 
 ## Environment Setup
 
-- **R environment**: Core R, Bioconductor, and GitHub packages (Seurat, Harmony, SoupX, DoubletFinder, Slingshot, tradeSeq, Monocle3, AUCell, CellChat, etc.) are listed in `env/R_packages.R`.
-- **Python / pySCENIC / RNA velocity environment**: Create the Conda environment from `env/pyscenic_env.yml`:
-  ```bash
-  conda env create -f env/pyscenic_env.yml
-  conda activate SCENIC
-  ```
+Reproducible Conda environment specifications (exported without local build hashes/prefixes) are provided in [`env/`](env/):
+
+| YAML Specification | Runtime | Key Packages & Modules |
+| :--- | :--- | :--- |
+| `env/Seurat.yml` | R `4.3.3` | Primary Seurat (`4.4.0`), SoupX, DoubletFinder, harmony, AUCell, CellChat (`1.6.1`), KEGGREST (`01`, `02`, `05`, `06`, `08`) |
+| `env/r-velo.yml` | R `4.1.3`, Python `3.11.0` | velocyto (`0.17.17`), velocyto.R (`0.6`), SeuratWrappers (`03` RNA velocity) |
+| `env/monocle3.yml` | R `4.4.3`, Python `3.14.3` | Monocle3 (`1.4.26`), Seurat (`4.4.0`), SeuratWrappers (`03` Monocle3) |
+| `env/SCENIC.yml` | Python `3.9.13`, R `4.1.3` | pySCENIC (`0.12.1`), arboreto, ctxcore, loompy, SeuratDisk (`04`) |
+| `env/cellchat.yml` | R `4.2.2` | Exported `cellchat` base toolchain (`CellChat 1.6.1` itself is installed in `env/Seurat.yml`) |
+| `env/LINCS.yml` | R `4.1.3` | fgsea (`1.24.0`), cmapR (`1.12.0`) (`07`) |
+
+Create an environment with:
+```bash
+conda env create -f env/<env_name>.yml
+conda activate <env_name>
+```
+
+> **Note:** Conda YAMLs record Conda and pip dependencies. CRAN, Bioconductor, and GitHub R packages installed inside R (e.g., `DoubletFinder`, `CellChat`, `velocyto.R`, `monocle3`, `fgsea`, `cmapR`) are documented with exact versions in each YAML header.
 
 ---
 
