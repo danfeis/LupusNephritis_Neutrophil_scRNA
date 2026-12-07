@@ -11,7 +11,7 @@ library(pheatmap)
 ## already pval filter; NES select; 'BRD' filter; keep 'trt_cp' and 'trt_lig'; Drugs in upper case; FDA approved labeled
 ## upregulated genes --> NES < 0
 ## downregulated genes --> NES > 0
-LINCS_Neu_up_all <- read.csv('Genelist/Druglist_LINCS_Neutrophil_UP_All.csv') # 12532
+LINCS_Neu_up_all <- read.csv('Genelist/Druglist_LINCS_Neutrophil_UP_All.csv')
 LINCS_Neu_up_sig <- read.csv('Genelist/Druglist_LINCS_FDAApproved_Neu_noRibo_minSize5_UP_Coumpound.csv') 
 LINCS_Neu_up_sig <- LINCS_Neu_up_sig %>% arrange(NES) %>% filter(padj < 0.05, NES < 0, pert_type=='trt_cp', !startsWith(pert_iname,'BRD')) # 23
 
