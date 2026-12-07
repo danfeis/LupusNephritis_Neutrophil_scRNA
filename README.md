@@ -41,7 +41,7 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
     ├── 05_kidney_neutrophil/                # Kidney scRNA-seq processing, blood-to-kidney mapping, scDEG & CellChat
     ├── 06_metabolism/                       # Neutrophil KEGG metabolic pathway AUCell scoring
     ├── 07_lincs/                            # LINCS L1000 connectivity scoring & FDA drug filtering
-    └── 08_figures_tables/                   # Manuscript Main Figures (1-7), Supplementary Figures & Tables
+    └── 08_figures/                          # Manuscript Main Figures (1-7)
 ```
 
 ---
@@ -69,16 +69,14 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
    - `Seurat_Neutrophil_KEGGMetabolism.R`
 7. **LINCS L1000 Drug Repurposing (`scripts/07_lincs/`)**
    - `Seurat_Neutrophil_LINCS_noRibo.R` → `Seurat_Neutrophil_LINCS_FDADrug.R`
-8. **Manuscript Figures & Supplementary Tables (`scripts/08_figures_tables/`)**
+8. **Manuscript Figures (`scripts/08_figures/`)**
    - `Figure1_wholeblood.R` → Figure 1
    - `Figure2_wholeblood_scRNA.R` → Figure 2
    - `Figure3_Neutrophil_scRNA.R` → Figure 3
    - `Figure4_Neutrophil_ISG.R` → Figure 4
    - `Figure5_Neutrophil_C10.R` → Figure 5
    - `Figure6_Neutrophil_Metabolism.R` → Figure 6
-   - `Figure8_Neutrophil_LINCS.R` → Figure 7 *(original script filename retained)*
-   - `Figures_SupplementaryFigures.R` → Supplementary Figures S2-S25
-   - `Figures_SupplementaryTables.R` → Supplementary Tables S3-S36
+   - `Figure7_Neutrophil_LINCS.R` → Figure 7
 
 ---
 
@@ -110,11 +108,11 @@ When reproducing scripts locally, place or decompress files from `resources/` as
 | Repository Location | Expected Script Path |
 | :--- | :--- |
 | `resources/genelists/` | `Genelist/` |
-| `resources/kegg_metabolism/KEGG_hsa_metabolism2.tsv` | Working directory `KEGG_hsa_metabolism2.tsv` (`06_metabolism`) / `Genelist/KEGG_hsa_metabolism2.tsv` (`08_figures_tables`) |
+| `resources/kegg_metabolism/KEGG_hsa_metabolism2.tsv` | Working directory `KEGG_hsa_metabolism2.tsv` (`06_metabolism`) / `Genelist/KEGG_hsa_metabolism2.tsv` (`08_figures`) |
 | `resources/lincs/Products.txt` | `LINCS/FDADrug/Products.txt` |
 | `resources/magma/*.txt` | `MAGMA/` |
-| `resources/pyscenic/SCENIC_TFTarget_Select_All.tsv.gz` | Decompress to `SCENIC_TFTarget_Select_All.tsv` (`04_scenic_regulon`) or `SCENIC_CellType/TFTarget/SCENIC_TFTarget_Select_All.tsv` (`08_figures_tables`) |
-| `resources/pyscenic/SCENIC_TFTarget_Neutrophil_Select.tsv.gz` | Decompress to `SCENIC_TFTarget_Neutrophil.tsv` (`04_scenic_regulon`) or `Genelist/SCENIC_TFTarget_Neutrophil.tsv` (`08_figures_tables`) |
+| `resources/pyscenic/SCENIC_TFTarget_Select_All.tsv.gz` | Decompress to `SCENIC_TFTarget_Select_All.tsv` (`04_scenic_regulon`) |
+| `resources/pyscenic/SCENIC_TFTarget_Neutrophil_Select.tsv.gz` | Working directory `SCENIC_TFTarget_Neutrophil_Select.tsv.gz` (`04_scenic_regulon`) or `Genelist/SCENIC_TFTarget_Neutrophil_Select.tsv.gz` (`08_figures`) |
 
 ---
 

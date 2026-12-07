@@ -7,7 +7,7 @@ library(AUCell)
 library(RColorBrewer)
 
 ## SCENIC
-TF_target <- read_tsv('SCENIC_TFTarget_Neutrophil.tsv')
+TF_target <- read_tsv('SCENIC_TFTarget_Neutrophil_Select.tsv.gz')
 
 ## Neutrophil TF
 Neu_TF <- read.csv('Genelist_SCENIC_NeuTF.csv')
