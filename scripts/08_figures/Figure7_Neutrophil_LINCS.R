@@ -39,7 +39,7 @@ p1 <- ggplot() +
 ggsave('Figures/Figure7B_Neutrophil_LINCS_NeuscDEGs_Volcano.pdf', p1, width = 10, height = 10)
 
 
-################################################### Fig7D. GO for FDA-approved drug leading genes
+################################################### Fig7E. GO for FDA-approved drug leading genes
 GO_LINCS_files <- list.files(path = "Genelist", pattern = "^GOBP3_LINCS_", full.names = TRUE)
 GO_LINCS_df <- lapply(GO_LINCS_files, function(file){
     drug_name <- sub("\\.csv$", "", sub("^GOBP3_LINCS_", "", basename(file)))
@@ -84,7 +84,7 @@ p_GO_LINCS <- ggplot(GO_LINCS_df_combine_sig2, aes(x = Drug, y = Term, fill = lo
   ) +
   labs(title = "GO Term Enrichment Across Drugs")
 
-ggsave('Figures/Figure7D_Neutrophil_LINCS_GOAnalysis.pdf', p_GO_LINCS, width = 8, height = 10)
+ggsave('Figures/Figure7E_Neutrophil_LINCS_GOAnalysis.pdf', p_GO_LINCS, width = 8, height = 10)
 
 ################################################### Fig7F. Heatmap of median AUC score of drugs across Neu subpopulations
 ## drugs
