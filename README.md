@@ -40,7 +40,7 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
     ├── 04_scenic_regulon/                   # Cell-type pySCENIC pipeline & neutrophil TF/ISG regulation
     ├── 05_kidney_neutrophil/                # Kidney scRNA-seq processing, blood-to-kidney mapping, scDEG & CellChat
     ├── 06_metabolism/                       # Neutrophil KEGG metabolic pathway AUCell scoring
-    ├── 07_lincs/                            # LINCS L1000 connectivity scoring, FDA drug filtering & AUCell
+    ├── 07_lincs/                            # LINCS L1000 connectivity scoring & FDA drug filtering
     └── 08_figures_tables/                   # Manuscript Main Figures (1-7), Supplementary Figures & Tables
 ```
 
@@ -68,7 +68,7 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
 6. **Immunometabolic Profiling (`scripts/06_metabolism/`)**
    - `Seurat_Neutrophil_KEGGMetabolism.R`
 7. **LINCS L1000 Drug Repurposing (`scripts/07_lincs/`)**
-   - `Seurat_Neutrophil_LINCS.R` / `Seurat_Neutrophil_LINCS_noRibo.R` → `Seurat_Neutrophil_LINCS_FDADrug.R` → `Seurat_Neutrophil_LINCS_AUCScore.R`
+   - `Seurat_Neutrophil_LINCS_noRibo.R` → `Seurat_Neutrophil_LINCS_FDADrug.R`
 8. **Manuscript Figures & Supplementary Tables (`scripts/08_figures_tables/`)**
    - `Figure1_wholeblood.R` → Figure 1
    - `Figure2_wholeblood_scRNA.R` → Figure 2
