@@ -56,14 +56,14 @@ Neutrophils are increasingly implicated in lupus nephritis (LN), yet whether the
 
 | Step | Directory | Summary |
 | :--- | :--- | :--- |
-| 1 | `scripts/01_wholeblood_processing/` | Whole-blood SoupX/DoubletFinder QC, Seurat integration, UMAP, scDEGs, AUCell & PCA |
-| 2 | `scripts/02_neutrophil_processing/` | Neutrophil subclustering, maturation/ISG/cytokine AUCell scoring & scDEGs |
-| 3 | `scripts/03_trajectory_velocity/` | RNA velocity (`velocyto.R`), Slingshot + tradeSeq lineage DE & Monocle3 validation |
-| 4 | `scripts/04_scenic_regulon/` | Cell-type pySCENIC workflow (`seurat2loom` → GRN → cisTarget → AUCell) & neutrophil TF/ISG analysis |
-| 5 | `scripts/05_kidney_neutrophil/` | Kidney scRNA-seq processing, blood-to-kidney mapping, tissue-remodeling DEGs & CellChat |
-| 6 | `scripts/06_metabolism/` | Neutrophil KEGG metabolic pathway AUCell scoring |
-| 7 | `scripts/07_lincs/` | LINCS L1000 GSEA connectivity mapping (`noRibo`, `minSize = 5`) & FDA drug filtering |
-| 8 | `scripts/08_figures/` | Manuscript main figures (`Figure1`-`Figure7`) |
+| 1 | `scripts/01_wholeblood_processing/` | Whole-blood quality control, integration, clustering, differential expression, and pathway scoring |
+| 2 | `scripts/02_neutrophil_processing/` | Neutrophil subclustering, maturation/ISG/cytokine scoring, and differential expression |
+| 3 | `scripts/03_trajectory_velocity/` | RNA velocity, lineage trajectory reconstruction, and pseudotime differential expression |
+| 4 | `scripts/04_scenic_regulon/` | Cell-type gene regulatory network inference and neutrophil TF-ISG regulatory analysis |
+| 5 | `scripts/05_kidney_neutrophil/` | Kidney scRNA-seq processing, blood-to-kidney mapping, tissue-remodeling differential expression, and cell-cell communication |
+| 6 | `scripts/06_metabolism/` | Neutrophil KEGG metabolic pathway scoring |
+| 7 | `scripts/07_lincs/` | LINCS L1000 drug connectivity mapping and FDA-approved drug filtering |
+| 8 | `scripts/08_figures/` | Generation of manuscript main figures |
 
 ---
 
